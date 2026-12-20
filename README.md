@@ -18,7 +18,16 @@ In Padly unter „Plugins“ → „Bibliothek…“.
 |---|---|---|---|
 | <img src="images/uhr.png" width="48" alt="Symbol"> | Uhr | Uhrzeit, Kurzzeitwecker, Wiedergabetaste | Mitteilungen, Medien |
 | <img src="images/zaehler.png" width="48" alt="Symbol"> | Zähler | Tastendrücke zählen | keine |
+| <img src="images/home-assistant.png" width="48" alt="Symbol"> | Home Assistant | Geräte aus Home Assistant je Taste auswählen, schalten und Status sehen | Netzwerk |
 | <img src="images/medien.png" width="48" alt="Symbol"> | Medien | Wiedergabe und Lautstärke | Medien |
+
+### Home Assistant einrichten
+
+1. In den Plugin-Einstellungen die Adresse eintragen (z. B. `http://192.168.x.x:8123`).
+2. Einen langlebigen Zugriffstoken eines Administrators eintragen (in Home Assistant unter dem eigenen Profil).
+3. Einer Taste „Home Assistant: Gerät“ zuweisen und das Gerät aus der Liste wählen.
+
+Braucht ein Padly mit Auswahllisten aus Plugins. Bei `http://` läuft der Token unverschlüsselt durchs Netz.
 
 ## Plugin hinzufügen
 

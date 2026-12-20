@@ -1,0 +1,46 @@
+{
+  "id": "de.janluca22467.homeassistant-padly",
+  "name": "Home Assistant",
+  "version": "2.0.0",
+  "minAppVersion": "1.0",
+  "description": "Wähle je Taste ein Gerät aus Home Assistant: schalten und Status sehen.",
+  "main": "plugin.js",
+  "permissions": [
+    "network"
+  ],
+  "actions": [
+    {
+      "id": "device",
+      "title": "Gerät",
+      "symbol": "lightbulb.fill",
+      "parameters": [
+        {
+          "key": "entity",
+          "type": "choice",
+          "title": "Gerät aus Home Assistant",
+          "dynamic": true
+        }
+      ]
+    },
+    {
+      "id": "scan",
+      "title": "Geräte neu laden",
+      "symbol": "magnifyingglass"
+    }
+  ],
+  "settings": [
+    {
+      "key": "url",
+      "type": "text",
+      "title": "Adresse, z. B. http://192.168.x.x:8123",
+      "host": true
+    },
+    {
+      "key": "token",
+      "type": "text",
+      "title": "Zugriffstoken",
+      "secret": true,
+      "default": ""
+    }
+  ]
+}

@@ -1,6 +1,15 @@
 {
   "plugins" : [
     {
+      "description" : "Wähle je Taste ein Gerät aus Home Assistant: schalten und Status sehen.",
+      "id" : "de.janluca22467.homeassistant-padly",
+      "image" : "images/home-assistant.png",
+      "name" : "Home Assistant",
+      "package" : "packages/home-assistant.padplug",
+      "sha256" : "a45c2324989146eae6a53c87affb017b31f57c4535510b8e88c3550476aea6a2",
+      "version" : "2.0.0"
+    },
+    {
       "description" : "Wiedergabe, Titelwechsel und Lautstärke.",
       "id" : "de.jan-luca.medien",
       "image" : "images/medien.png",

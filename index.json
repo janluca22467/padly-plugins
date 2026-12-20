@@ -3,25 +3,28 @@
     {
       "description" : "Wiedergabe, Titelwechsel und Lautstärke.",
       "id" : "de.jan-luca.medien",
+      "image" : "images/medien.png",
       "name" : "Medien",
       "package" : "packages/medien.padplug",
-      "sha256" : "bbffb04c477b9c139146523338d94f43fa1efba47eefd42811308a02d23fd0cc",
+      "sha256" : "d229b5175595fe50f1e850b93340da7dfc36b3be96dd88b2b00a98b4bfb12c22",
       "version" : "1.0.0"
     },
     {
       "description" : "Uhrzeit auf der Taste, ein Kurzzeitwecker und eine Wiedergabetaste.",
       "id" : "de.jan-luca.uhr",
+      "image" : "images/uhr.png",
       "name" : "Uhr",
       "package" : "packages/uhr.padplug",
-      "sha256" : "50842b7a2a968b18e1586e4790e1dff9bb9e416170cf41d3b7cbfb03789c3590",
+      "sha256" : "476777ee9ab7a5bc6456422b99988f1a2008716ce902fd0fb826d371994246ff",
       "version" : "1.0.0"
     },
     {
       "description" : "Zählt Tastendrücke hoch und setzt sie zurück.",
       "id" : "de.jan-luca.zaehler",
+      "image" : "images/zaehler.png",
       "name" : "Zähler",
       "package" : "packages/zaehler.padplug",
-      "sha256" : "43dfccbf691b9ca36a657a68270c2a94233fb19894e9c811b6967102defd0200",
+      "sha256" : "c8d00f9ae680c791f58f36c5e47ae9bdbcaa821228bff564824195a813ac7345",
       "version" : "1.0.0"
     }
   ]

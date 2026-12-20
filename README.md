@@ -14,16 +14,17 @@
 
 In Padly unter „Plugins“ → „Bibliothek…“.
 
-| Plugin | Zweck | Rechte |
-|---|---|---|
-| Uhr | Uhrzeit, Kurzzeitwecker, Wiedergabetaste | Mitteilungen, Medien |
-| Zähler | Tastendrücke zählen | keine |
-| Medien | Wiedergabe und Lautstärke | Medien |
+| | Plugin | Zweck | Rechte |
+|---|---|---|---|
+| <img src="images/uhr.png" width="48" alt="Symbol"> | Uhr | Uhrzeit, Kurzzeitwecker, Wiedergabetaste | Mitteilungen, Medien |
+| <img src="images/zaehler.png" width="48" alt="Symbol"> | Zähler | Tastendrücke zählen | keine |
+| <img src="images/medien.png" width="48" alt="Symbol"> | Medien | Wiedergabe und Lautstärke | Medien |
 
 ## Plugin hinzufügen
 
 1. Ordner unter `plugins/` anlegen, mit `manifest.json` ohne `files` und dem Skript.
-2. Pakete und Verzeichnis neu bauen und signieren:
+2. Optional ein Bild als `images/<name>.png` ablegen (256×256, höchstens 200 KB).
+3. Pakete und Verzeichnis neu bauen und signieren:
 
 ```bash
 swift tools/plugin.swift library .

@@ -19,6 +19,15 @@
       "version" : "1.0.0"
     },
     {
+      "description" : "Zeigt Cover, Titel, Interpret und Fortschritt des laufenden Songs und steuert die Wiedergabe.",
+      "id" : "de.jan-luca.musik",
+      "image" : "images/musik.png",
+      "name" : "Music Control",
+      "package" : "packages/musik.padplug",
+      "sha256" : "d9d4fb352d02023bc40614ed724ae640f7b73263cad607f0653e6c968701e42f",
+      "version" : "1.0.0"
+    },
+    {
       "description" : "Uhrzeit auf der Taste, ein Kurzzeitwecker und eine Wiedergabetaste.",
       "id" : "de.jan-luca.uhr",
       "image" : "images/uhr.png",

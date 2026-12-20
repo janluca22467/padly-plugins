@@ -23,6 +23,11 @@ In Padly unter „Plugins“ → „Bibliothek…“ auf „Installieren…“ k
 | <img src="images/zaehler.png" width="48" alt="Symbol"> | Zähler | Tastendrücke zählen | keine |
 | <img src="images/home-assistant.png" width="48" alt="Symbol"> | Home Assistant | Geräte aus Home Assistant je Taste auswählen, schalten und Status sehen | Netzwerk |
 | <img src="images/medien.png" width="48" alt="Symbol"> | Medien | Wiedergabe und Lautstärke | Medien |
+| <img src="images/musik.png" width="48" alt="Symbol"> | Music Control | Cover, Titel, Interpret und Fortschritt des laufenden Songs, Wiedergabe steuern | Wiedergabe lesen, Medien |
+
+### Music Control einrichten
+
+Braucht Padly 1.4. Einer Taste „Music Control: Läuft gerade“ zuweisen. Beim ersten Mal fragt macOS, ob Padly „Musik“ steuern darf; ohne Erlaubnis bleibt die Taste bei „Musik“. Die Erlaubnis lässt sich unter Systemeinstellungen → Datenschutz & Sicherheit → Automation ändern. Anbieter: Apple Music.
 
 ### Home Assistant einrichten
 

@@ -1,0 +1,17 @@
+{
+  "id": "de.jan-luca.medien",
+  "name": "Medien",
+  "version": "1.0.0",
+  "minAppVersion": "1.0",
+  "description": "Wiedergabe, Titelwechsel und Lautstärke.",
+  "author": "Jan-Luca",
+  "main": "plugin.js",
+  "permissions": ["media"],
+  "actions": [
+    { "id": "toggle", "title": "Play/Pause", "symbol": "playpause.fill", "permissions": ["media"] },
+    { "id": "next", "title": "Nächster Titel", "symbol": "forward.fill", "permissions": ["media"] },
+    { "id": "previous", "title": "Vorheriger Titel", "symbol": "backward.fill", "permissions": ["media"] },
+    { "id": "quieter", "title": "Leiser", "symbol": "speaker.wave.1.fill", "permissions": ["media"] },
+    { "id": "louder", "title": "Lauter", "symbol": "speaker.wave.3.fill", "permissions": ["media"] }
+  ]
+}

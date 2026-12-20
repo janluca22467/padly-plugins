@@ -7,7 +7,7 @@
 **Fertige, signierte Plugins für Padly, das Tastenfeld für den Mac im Browser.**
 
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-35383D)
-[![Padly laden](https://img.shields.io/badge/Padly-laden-C4356F)](https://github.com/janluca22467/padly-releases)
+[![Padly laden](https://img.shields.io/badge/Padly-laden-C4356F)](https://github.com/janluca22467/Padly/releases/latest)
 
 <img src="docs/bibliothek.png" width="520" alt="Die Plugin-Bibliothek in Padly mit Home Assistant, Medien, Uhr und Zähler">
 

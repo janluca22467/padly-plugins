@@ -6,13 +6,16 @@
 
 **Fertige, signierte Plugins für Padly, das Tastenfeld für den Mac im Browser.**
 
-<img src="docs/querformat.png" width="720" alt="Padly-Tasten im Browser">
+![macOS 14+](https://img.shields.io/badge/macOS-14%2B-35383D)
+[![Padly laden](https://img.shields.io/badge/Padly-laden-C4356F)](https://github.com/janluca22467/padly-releases)
+
+<img src="docs/bibliothek.png" width="520" alt="Die Plugin-Bibliothek in Padly mit Home Assistant, Medien, Uhr und Zähler">
 
 </div>
 
 ## Installieren
 
-In Padly unter „Plugins“ → „Bibliothek…“.
+In Padly unter „Plugins“ → „Bibliothek…“ auf „Installieren…“ klicken. Updates spielt Padly selbst ein, mit Sicherung; bei neuen Rechten fragt es vorher.
 
 | | Plugin | Zweck | Rechte |
 |---|---|---|---|
